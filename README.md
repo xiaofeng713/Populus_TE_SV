@@ -1,19 +1,10 @@
-# Populus_TE_SV: Patterns of transposable element–associated structural variation and promoter divergence in the *Populus* pangenome
-
-
-
-
-Analysis and figure-reproduction codebase accompanying the manuscript:
-
-
-
-
-> **Patterns of transposable element–associated structural variation and promoter divergence in the *Populus* pangenome**.
-
-
 
 
 ## Repository Structure
+
+
+
+
 
 
 
@@ -35,7 +26,15 @@ github_repo_populus_te_sv/
 
 
 
+
+
+
+
 ## Core Methods Implemented
+
+
+
+
 
 
 
@@ -52,14 +51,26 @@ github_repo_populus_te_sv/
 
 
 
+
+
+
+
 ## Data Availability
+
+
+
+
 
 
 
 
 - **28 public genome assemblies** (27 *Populus* + *Salix purpurea* outgroup): sources, DOIs, repository accessions, and BUSCO v6.1.0 metrics are listed in `Additional file 2 (Table S1)`.
 - **27 developing xylem RNA-seq libraries** (*P. trichocarpa*): ENA `PRJEB19784` (`ERR1864465–ERR1864491`).
-- **Derived datasets** (9,061-model pan-TE consensus FASTA `panTE_candidate_v1.fa`, Supplementary TSVs, BUSCO QC tables, and Main Figure source data): archived on Zenodo at `[INSERT ZENODO DATA DOI]`.
+- **Derived datasets** (9,061-model pan-TE consensus FASTA `panTE_candidate_v1.fa`, Supplementary TSVs, BUSCO QC tables, and Main Figure source data): archived on Zenodo at `https://doi.org/10.5281/zenodo.25448276`.
+
+
+
+
 
 
 
@@ -69,7 +80,15 @@ github_repo_populus_te_sv/
 
 
 
+
+
+
+
 Released under the **MIT License** (see `LICENSE`).
+
+
+
+
 
 
 
