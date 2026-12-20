@@ -1,0 +1,17 @@
+variable	category_key	display_label	hex
+TE	Gypsy	Gypsy	#EF4359
+TE	Copia	Copia	#FF902A
+TE	Other LTR	Other LTR	#F5A5B6
+TE	Helitron	Helitron	#CD4DAD
+TE	TIR	TIR	#DEA32D
+TE	LINE	LINE	#8464E5
+TE	SINE	SINE	#C79AE9
+TE	Unclassified	Unclassified	#B9B9BD
+SV	DEL	DEL	#219FE2
+SV	INS	INS (pure)	#00AB91
+SV	INS_replacement	INS (replacement)	#76DBC8
+SV	INV	INV	#426FDE
+SV	CXSV	CXSV	#3DA2B5
+TE	LTR	LTR (pooled)	#E66680
+TE	OtherDNA	Other DNA	#B99859
+SV	INS_all	INS (pooled)	#28C0AE

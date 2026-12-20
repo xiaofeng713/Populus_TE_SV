@@ -1,0 +1,24 @@
+name: populus_te_sv
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.10
+  - numpy
+  - numba
+  - pandas
+  - scipy
+  - r-base>=4.5
+  - r-ggplot2
+  - r-patchwork
+  - r-dplyr
+  - r-tidyr
+  - r-readr
+  - r-scales
+  - r-data.table
+  - r-openxlsx
+  - r-svglite
+  - r-ggrepel
+  - r-pdftools
+  - r-magick

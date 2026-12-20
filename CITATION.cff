@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this codebase or derived datasets, please cite the accompanying manuscript."
+title: "Populus_TE_SV: Analysis and visualization codebase for TE-associated structural variation and promoter divergence in the Populus pangenome"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: "Bo"
+    given-names: "Lei"
+  - family-names: "Song"
+    given-names: "Haisheng"
+  - family-names: "Zhang"
+    given-names: "Hongyu"
+  - family-names: "Wang"
+    given-names: "Mengmeng"
+  - family-names: "Sun"
+    given-names: "Xiyuan"
+  - family-names: "Che"
+    given-names: "Yanhui"
+    email: "carcaryh@163.com"
+repository-code: "https://github.com/[USERNAME]/Populus_TE_SV"
